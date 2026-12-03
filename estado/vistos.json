@@ -776,7 +776,7 @@
   "nvidia": 1,
   "unilever": 1
  },
- "ultima_corrida": "2026-12-02",
+ "ultima_corrida": "2026-12-03",
  "vistos": {
   "_getonbrd": {
    "analytics-engineer-jr-galilei-remote": "2026-10-09",
@@ -1006,7 +1006,9 @@
   "ge": {},
   "gehealthcare": {},
   "generalmotors": {},
-  "gofundme": {},
+  "gofundme": {
+   "8380406": "2026-12-03"
+  },
   "gsk": {},
   "intel": {},
   "johnsonjohnson": {},
