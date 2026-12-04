@@ -772,11 +772,9 @@
  "fallas": {
   "delltechnologies": 2,
   "mercadolibre": 2,
-  "microsoft": 2,
-  "nvidia": 1,
-  "unilever": 1
+  "microsoft": 2
  },
- "ultima_corrida": "2026-12-03",
+ "ultima_corrida": "2026-12-04",
  "vistos": {
   "_getonbrd": {
    "analytics-engineer-jr-galilei-remote": "2026-10-09",
@@ -1009,7 +1007,10 @@
   "gofundme": {
    "8380406": "2026-12-03"
   },
-  "gsk": {},
+  "gsk": {
+   "/job/Argentina---Buenos-Aires-Province---Buenos-Aires/Agente-de-Propaganda-Mdica--APM----Lnea-Respiratoria_452250": "2026-12-04",
+   "/job/Argentina---Buenos-Aires-Province---Buenos-Aires/Agente-de-Propaganda-Mdica--APM----Vacunas-Pediatricas---GBA-Norte_452246": "2026-12-04"
+  },
   "intel": {},
   "johnsonjohnson": {},
   "kavak": {},
@@ -1050,6 +1051,7 @@
   "shell": {},
   "snowflake": {},
   "thermofisherscientific": {},
+  "unilever": {},
   "visa": {},
   "vmware": {},
   "warnerbros": {},
