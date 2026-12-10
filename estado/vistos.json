@@ -186,7 +186,7 @@
    }
   },
   "digitasargentina": {
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-10",
    "fuente": null
   },
   "direccionahr": {
@@ -774,7 +774,11 @@
   "mercadolibre": 2,
   "microsoft": 2
  },
+<<<<<<< HEAD
  "ultima_corrida": "2026-12-09",
+=======
+ "ultima_corrida": "2026-12-10",
+>>>>>>> 9f4d67fb7b4a3269507fe63fd28b825b0fefe2d1
  "vistos": {
   "_getonbrd": {
    "analytics-engineer-jr-galilei-remote": "2026-10-09",
